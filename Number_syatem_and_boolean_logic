@@ -1,0 +1,22 @@
+# Number systems and Boolean logics
+d = int(input("Enter a decimal number: "))
+print("Binary     :", bin(d))
+print("Octal      :", oct(d))
+print("Hexadecimal:", hex(d))
+b = input("Enter a binary number: ")
+print("Decimal of", b, "=", int(b, 2))
+
+print("\n--- Boolean Logic ---")
+a = int(input("Enter A (0/1): "))
+c = int(input("Enter B (0/1): "))
+print("A AND B =", a & c)
+print("A OR  B =", a | c) 
+print("NOT A   =", 0 if a else 1)
+print("A XOR B =", a ^ c) 
+
+# Truth table for AND 
+print("\nTruth Table - AND")
+print("A B | A AND B")
+for A in (0, 1):   
+  for B in (0, 1):       
+     print(A, B, "|", A & B) 
